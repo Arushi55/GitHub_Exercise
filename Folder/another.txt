@@ -1,0 +1,2 @@
+This is another file named another.txt.
+This file is contained inside the Folder folder in the GitHub_Exercise.
